@@ -1,0 +1,8 @@
+fastapi
+httpx
+pytest
+sqlalchemy
+uvicorn
+alembic
+chromadb
+langgraph

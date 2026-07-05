@@ -1,0 +1,10 @@
+{
+  "name": "闲页 SPACE",
+  "appid": "__UNI__BOOKSTORE",
+  "description": "闲下来翻阅书页，享受生活",
+  "versionName": "0.1.0",
+  "versionCode": "1",
+  "h5": {
+    "title": "闲页 SPACE"
+  }
+}

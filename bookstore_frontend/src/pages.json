@@ -1,0 +1,66 @@
+{
+  "pages": [
+    {
+      "path": "pages/member/books",
+      "style": { "navigationBarTitleText": "闲页 SPACE" }
+    },
+    {
+      "path": "pages/member/login",
+      "style": { "navigationBarTitleText": "会员登录" }
+    },
+    {
+      "path": "pages/member/register",
+      "style": { "navigationBarTitleText": "会员注册" }
+    },
+    {
+      "path": "pages/member/book-detail",
+      "style": { "navigationBarTitleText": "图书详情" }
+    },
+    {
+      "path": "pages/member/reader",
+      "style": { "navigationBarTitleText": "闲页阅读器" }
+    },
+    {
+      "path": "pages/member/cart",
+      "style": { "navigationBarTitleText": "购物车" }
+    },
+    {
+      "path": "pages/member/orders",
+      "style": { "navigationBarTitleText": "我的订单" }
+    },
+    {
+      "path": "pages/member/order-detail",
+      "style": { "navigationBarTitleText": "订单详情" }
+    },
+    {
+      "path": "pages/admin/login",
+      "style": { "navigationBarTitleText": "管理员登录" }
+    },
+    {
+      "path": "pages/admin/categories",
+      "style": { "navigationBarTitleText": "分类管理" }
+    },
+    {
+      "path": "pages/admin/books",
+      "style": { "navigationBarTitleText": "图书管理" }
+    },
+    {
+      "path": "pages/admin/chapters",
+      "style": { "navigationBarTitleText": "章节管理" }
+    },
+    {
+      "path": "pages/admin/orders",
+      "style": { "navigationBarTitleText": "订单管理" }
+    },
+    {
+      "path": "pages/admin/order-detail",
+      "style": { "navigationBarTitleText": "订单详情" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "闲页 SPACE",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f6f7fb"
+  }
+}
